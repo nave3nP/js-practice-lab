@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans:
+    ui-sans-system, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono",
+    monospace;
+
+  /* Near-black, single indigo accent. Borders do the layering. */
+  --color-app: #08090a;
+  --color-sidebar: #0c0d0f;
+  --color-surface: #101113;
+  --color-raised: #16171b;
+  --color-hover: #1a1b1f;
+  --color-hairline: #212227;
+  --color-ink: #f7f8f8;
+  --color-muted: #8a8f98;
+  --color-faint: #62666d;
+  --color-accent: #5e6ad2;
+  --color-accent-hover: #6e7ae0;
+  --color-accent-soft: #9aa3e8;
+  --color-success: #4cb782;
+  --color-danger: #eb5757;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #08090a;
+  color: #f7f8f8;
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+::selection {
+  background-color: rgb(94 106 210 / 0.4);
+}
+
+/* Visible keyboard focus everywhere interactive. */
+:focus-visible {
+  outline: 2px solid #5e6ad2;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Quiet scrollbars that match the shell. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2c31 transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
