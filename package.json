@@ -5,6 +5,7 @@
     "@codemirror/state": "^6.0.0",
     "@codemirror/theme-one-dark": "^6.1.3",
     "@codemirror/view": "^6.0.0",
+    "@opennextjs/cloudflare": "^1.21.2",
     "codemirror": "^6.0.2",
     "next": "16.5.3",
     "react": "19.3.1",
@@ -20,7 +21,8 @@
     "eslint-config-next": "16.5.3",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.16",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "wrangler": "^4.177.0"
   },
   "engines": {
     "node": ">=20"
@@ -33,7 +35,11 @@
     "lint": "eslint .",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "verify": "tsx scripts/verify.ts"
+    "verify": "tsx scripts/verify.ts",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
   "version": "1.0.0",
   "author": "Naveen Pramuditha (https://naveenpramuditha.com)"

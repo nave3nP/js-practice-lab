@@ -23,3 +23,11 @@ test-results/
 .DS_Store
 *.pem
 npm-debug.log*
+
+# OpenNext
+.open-next
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
