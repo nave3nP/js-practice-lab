@@ -5,8 +5,7 @@ JavaScript by writing real functions: run automated tests in your browser,
 reveal hints when you are stuck, and study an explained solution when you
 are done. No sign-up, no paywall, no backend.
 
-> **Live demo:** _add the deployed URL here once it is live_
-> (for example `https://js.naveenpramuditha.com`).
+> **Live demo:** https://js.naveenpramuditha.com/
 
 Built by [Naveen Pramuditha](https://naveenpramuditha.com).
 
@@ -169,7 +168,6 @@ No external services are required.
 4. Set `NEXT_PUBLIC_SITE_URL` to the final URL in
    **Settings > Environment Variables** and redeploy, so canonical and
    social-share URLs match the live domain.
-5. Replace the live-demo placeholder at the top of this README.
 
 **Any Node host:** `npm install`, `npm run build`, then `npm run start`
 (set `PORT` if your host requires a specific port).
